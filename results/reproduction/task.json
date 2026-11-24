@@ -1,0 +1,10 @@
+{
+  "created": "2026-11-24T11:36:43.907525+00:00",
+  "depends_on": [],
+  "id": "t-ac45c3d1f649",
+  "instructions": "Read QUESTION.md, protocol.json, sources/paper.json and docs/artifact-contract.md. Implement the published 3D construction as research code under src/ (prefer src/replay.py with a CLI --phase reproduce --output artifacts). Run the prespecified reproduction grid. Use actual NumPy gradient descent from the previous task iterate until residual tolerance, and independently use the nearest-solution pseudoinverse update as a reference. Do not insert closed-form forgetting values instead of computing losses from predictions. Explain and audit the possible coefficient discrepancy in Appendix C.1 independently from its qualitative conclusion. Do not inspect/import/change evaluators/ or change the protocol to get a pass. Produce measurements.json, forgetting.png, analysis.md and result.json in artifacts as contracted. Use /Users/rafaelhajjar/miniconda3/bin/python; NumPy and Matplotlib are installed. Use one BLAS thread, Agg, and MPLCONFIGDIR=.plot-cache. No network, installs, extra agents, GPU/cloud jobs, or changes to the framework/evaluator/policy. Run focused research checks, not the framework test suite or demo. Keep the implementation concise and preserve exact commands and limitations. This is a reproduction, not a novel result.",
+  "kind": "experiment",
+  "phase": "reproduce",
+  "timeout_seconds": 900,
+  "title": "Reproduce harmful replay and audit the appendix coefficient"
+}

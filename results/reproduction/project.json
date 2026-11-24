@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "name": "research-harmful-replay",
+  "question": "At a fixed replay-memory budget, when does revisiting old examples increase forgetting, and can old-data-only selection reduce the harm without sacrificing the new task?",
+  "domain": "ml",
+  "execution": {
+    "enabled": true,
+    "worker_command": [
+      "codex",
+      "exec",
+      "--json",
+      "--sandbox",
+      "workspace-write",
+      "-"
+    ],
+    "worker_usage_mode": "codex_json",
+    "evaluator_command": [
+      "/Users/rafaelhajjar/miniconda3/bin/python",
+      "evaluators/check_pilot.py",
+      "{artifacts}",
+      "{task}"
+    ],
+    "max_task_seconds": 900,
+    "max_artifact_bytes": 104857600
+  }
+}

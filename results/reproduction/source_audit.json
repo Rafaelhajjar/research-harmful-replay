@@ -1,0 +1,14 @@
+{
+  "url": "https://arxiv.org/pdf/2506.04377v1",
+  "local_path": "/Users/rafaelhajjar/Documents/Codex/2026-11-24/https-pequalnp-com-https-pequalnp-com/work/replay-paper/2506.04377v1.pdf",
+  "sha256": "a598a84fc32287b56644fe158e0fe04b87c92e942934bb26ee534fecb7d22a3c",
+  "matches_sources_paper_json": true,
+  "inspected_sections": [
+    "2.2 (printed pages 2-3)",
+    "3.1 / Theorem 3.2 (printed page 4)",
+    "Appendix C.1 (printed pages 16-17)"
+  ],
+  "extraction": "macOS PDFKit via local /usr/bin/swift; no install or network",
+  "visual_inspection": "PDFKit rendering of printed page 17 inspected to distinguish fractions and square roots in Eq. 24",
+  "coefficient_observation": "Eq. 24 prints -6/28 * alpha, followed by 9/196 * alpha^2. Its preceding projector gives -sqrt(6/7)/2 * alpha instead."
+}

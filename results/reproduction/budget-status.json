@@ -1,0 +1,30 @@
+{
+  "policy": {
+    "schema_version": 1,
+    "label": "Initial CPU-only research pilot",
+    "max_total_execution_seconds": 2700,
+    "max_worker_invocations": 3,
+    "max_reported_tokens": 100000,
+    "resource_policy": {
+      "device": "cpu",
+      "allow_cloud_compute": false,
+      "allow_paid_api_fallback": false
+    }
+  },
+  "usage": {
+    "charged_execution_seconds": 310.8817879999988,
+    "worker_invocations": 1,
+    "reported_tokens": 818859,
+    "unknown_usage_runs": [],
+    "in_progress_runs": []
+  },
+  "remaining": {
+    "execution_seconds": 2389.118212000001,
+    "worker_invocations": 2,
+    "reported_tokens_before_stop": 0
+  },
+  "can_start": false,
+  "stop_reasons": [
+    "reported-token stop threshold reached"
+  ]
+}

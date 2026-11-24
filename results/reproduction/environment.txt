@@ -1,0 +1,11 @@
+/Users/rafaelhajjar/miniconda3/bin/python
+3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]
+NumPy 2.2.6
+Matplotlib 3.10.6
+[{'numpy_version': '2.2.6',
+  'python': '3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, '
+            '11:23:37) [Clang 14.0.6 ]',
+  'uname': uname_result(system='Darwin', node='Rafaels-MacBook-Pro.local', release='24.6.0', version='Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T6041', machine='arm64')},
+ {'simd_extensions': {'baseline': ['NEON', 'NEON_FP16', 'NEON_VFPV4', 'ASIMD'],
+                      'found': ['ASIMDHP'],
+                      'not_found': ['ASIMDFHM']}}]

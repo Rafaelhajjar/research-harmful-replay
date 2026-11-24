@@ -1,0 +1,84 @@
+{
+  "id": "r-60324db9dd08412f",
+  "task_id": "t-ac45c3d1f649",
+  "baseline_commit": "7ad2643e97b89affdcb829c31fb4eea6e9aa40d0",
+  "worktree": "/Users/rafaelhajjar/Documents/Codex/2026-11-24/https-pequalnp-com-https-pequalnp-com/outputs/research-harmful-replay/.research/worktrees/r-60324db9dd08412f",
+  "started": "2026-11-24T11:36:55.048100+00:00",
+  "state": "checks_passed",
+  "claim_review": "pending_review",
+  "worker_command": [
+    "codex",
+    "exec",
+    "--json",
+    "--sandbox",
+    "workspace-write",
+    "-"
+  ],
+  "evaluator_command": [
+    "/Users/rafaelhajjar/miniconda3/bin/python",
+    "evaluators/check_pilot.py",
+    "{artifacts}",
+    "{task}"
+  ],
+  "framework_version": "1.1.0",
+  "reserved_seconds": 899.9549218330067,
+  "budget_before": {
+    "policy": {
+      "schema_version": 1,
+      "label": "Initial CPU-only research pilot",
+      "max_total_execution_seconds": 2700,
+      "max_worker_invocations": 3,
+      "max_reported_tokens": 100000,
+      "resource_policy": {
+        "device": "cpu",
+        "allow_cloud_compute": false,
+        "allow_paid_api_fallback": false
+      }
+    },
+    "usage": {
+      "charged_execution_seconds": 0,
+      "worker_invocations": 0,
+      "reported_tokens": 0,
+      "unknown_usage_runs": []
+    },
+    "remaining": {
+      "execution_seconds": 2700,
+      "worker_invocations": 3,
+      "reported_tokens_before_stop": 100000
+    },
+    "can_start": true,
+    "stop_reasons": []
+  },
+  "worker_exit": 0,
+  "worker_result": {
+    "summary": "Reproduced all 32 prespecified 3D cases with NumPy GD and a separate pseudoinverse trajectory. Replay x2 increases old-task forgetting; the printed Appendix C.1 replay coefficient disagrees with the displayed projector and measured losses.",
+    "outcome": "supports",
+    "claim": "For the pinned 3D construction and tested task counts, replay x2 at 32 retained bytes gives mean old-task SSE about 3/14 versus 3/[28(T-1)] without replay or with x1 replay, while all new-task SSE values are below 1e-24. The corrected coefficient supports the published qualitative harmful-replay conclusion but does not reproduce the printed 9/196 coefficient.",
+    "limitations": [
+      "Worker self-checks and a numerical reference are not independent supervisor validation.",
+      "Deterministic constructed training-task reproduction; no novel result, generalization, sampling uncertainty or formal proof.",
+      "Only the prespecified reproduction grid was run; no geometry sweep or old-data-only selector was evaluated.",
+      "Full replay retains 64 bytes versus 32 bytes for single-example replay and is an unmatched-memory control.",
+      "Float64 residual tolerances bound numerical precision; one-thread environment settings are recorded but runtime output does not report a measured BLAS thread count.",
+      "The coefficient audit is for arXiv:2506.04377v1; its numerical discrepancy does not invalidate the constant-versus-vanishing qualitative conclusion."
+    ],
+    "evidence": [
+      "measurements.json",
+      "forgetting.png",
+      "analysis.md",
+      "research_checks.json",
+      "source_audit.json",
+      "commands.txt",
+      "environment.txt"
+    ]
+  },
+  "evaluator_exit": 0,
+  "charged_execution_seconds": 310.8817879999988,
+  "model_usage": {
+    "status": "reported",
+    "reported_tokens": 818859,
+    "completed_turns": 1,
+    "metric": "input_tokens + output_tokens"
+  },
+  "finished": "2026-11-24T11:42:05.992981+00:00"
+}

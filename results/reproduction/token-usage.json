@@ -1,0 +1,10 @@
+{
+  "input_tokens": 806029,
+  "cached_input_tokens": 734720,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 12830,
+  "reasoning_output_tokens": 2419,
+  "raw_input_plus_output": 818859,
+  "uncached_input_plus_output": 84139,
+  "note": "Raw-token threshold was exceeded inside one completed turn. No further workers launched; this is not an account quota percentage."
+}

@@ -1,0 +1,22 @@
+{
+  "summary": "Reproduced all 32 prespecified 3D cases with NumPy GD and a separate pseudoinverse trajectory. Replay x2 increases old-task forgetting; the printed Appendix C.1 replay coefficient disagrees with the displayed projector and measured losses.",
+  "outcome": "supports",
+  "claim": "For the pinned 3D construction and tested task counts, replay x2 at 32 retained bytes gives mean old-task SSE about 3/14 versus 3/[28(T-1)] without replay or with x1 replay, while all new-task SSE values are below 1e-24. The corrected coefficient supports the published qualitative harmful-replay conclusion but does not reproduce the printed 9/196 coefficient.",
+  "limitations": [
+    "Worker self-checks and a numerical reference are not independent supervisor validation.",
+    "Deterministic constructed training-task reproduction; no novel result, generalization, sampling uncertainty or formal proof.",
+    "Only the prespecified reproduction grid was run; no geometry sweep or old-data-only selector was evaluated.",
+    "Full replay retains 64 bytes versus 32 bytes for single-example replay and is an unmatched-memory control.",
+    "Float64 residual tolerances bound numerical precision; one-thread environment settings are recorded but runtime output does not report a measured BLAS thread count.",
+    "The coefficient audit is for arXiv:2506.04377v1; its numerical discrepancy does not invalidate the constant-versus-vanishing qualitative conclusion."
+  ],
+  "evidence": [
+    "measurements.json",
+    "forgetting.png",
+    "analysis.md",
+    "research_checks.json",
+    "source_audit.json",
+    "commands.txt",
+    "environment.txt"
+  ]
+}

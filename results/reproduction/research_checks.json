@@ -1,0 +1,48 @@
+{
+  "check_type": "worker self-checks; not independent supervisor validation",
+  "cases_checked": 32,
+  "max_trajectory_weight_error_inf": 5.428435478904703e-12,
+  "max_training_residual_inf": 9.91706716746421e-13,
+  "max_forgetting_error_vs_derived_formula": 2.354172412566413e-12,
+  "nonzero_warm_start_fixture": "passed; null-space component preserved",
+  "paper_alpha": 0.9999999999999999,
+  "equation_24_projector_error": -0.4629100498862757,
+  "equation_24_printed_error": -0.21428571428571427,
+  "corrected_replay_coefficient": 0.21428571428571427,
+  "printed_replay_coefficient": 0.04591836734693878,
+  "coefficient_ratio": 4.666666666666666,
+  "measured_x2_to_none_ratios": [
+    {
+      "T": 2,
+      "x2_to_none": 1.9999999999780287
+    },
+    {
+      "T": 3,
+      "x2_to_none": 3.9999999999560574
+    },
+    {
+      "T": 4,
+      "x2_to_none": 5.9999999999340865
+    },
+    {
+      "T": 8,
+      "x2_to_none": 13.999999999846205
+    },
+    {
+      "T": 16,
+      "x2_to_none": 29.99999999967044
+    },
+    {
+      "T": 32,
+      "x2_to_none": 61.99999999931887
+    },
+    {
+      "T": 64,
+      "x2_to_none": 125.9999999986158
+    },
+    {
+      "T": 128,
+      "x2_to_none": 253.9999999972097
+    }
+  ]
+}
