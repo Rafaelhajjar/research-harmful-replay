@@ -1,0 +1,13 @@
+{
+  "title": "Replay Can Provably Increase Forgetting",
+  "arxiv_id": "2506.04377v1",
+  "url": "https://arxiv.org/pdf/2506.04377v1",
+  "sha256": "a598a84fc32287b56644fe158e0fe04b87c92e942934bb26ee534fecb7d22a3c",
+  "retrieved_at": "2026-11-24T11:35:43.897914+00:00",
+  "sections": [
+    "2.2",
+    "3.1",
+    "Appendix C.1"
+  ],
+  "scope": "Numerical reproduction of the published construction; audit coefficients separately from the qualitative theorem."
+}
